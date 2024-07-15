@@ -25,6 +25,8 @@ The stimulated nerve is indicated on the chart.
 
 5) You can add as many doses and/or different drugs and/or nerve stimuli as necessary. When you have finished your experiment, click the Stop button to stop the chart.
 
+![RatCVS Application](https://github.com/user-attachments/assets/469748f8-344a-4476-82d8-dd71a7684ff7)
+
 6) You can scroll backwards and forwards through the recording using the slider bar below the chart and/or change the duration of the display window by entering a new value into the Window Size box or by clicking the arrow buttons on either side.
 
 7) To make quantitative measurements from the traces, drag the green vertical readout cursor over the trace and note the numerical values of the traces on the display.
