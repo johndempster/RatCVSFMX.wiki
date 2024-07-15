@@ -1,0 +1,7 @@
+RatCVS is a simulation of a pithed rat experimental preparation for investigating the actions of drugs on the cardiovascular system. The 'pithed rat' experimental model was developed by R.E. Shipley in the late 1940s to investigate the action of drugs on blood pressure and heart rate. It was used extensively in the subsequent decades to characterize the action of drugs acting on the cardiovascular system and the types of receptors mediating the responses to drugs and remains in use to some extent to this day.
+
+"Pithing" refers to the destruction of spinal cord pathways by the insertion of a metal rod into the spinal column, severing all the nerve connections between the brain and the cardiovascular system. In a normal rat, the central baroreceptor reflex system greatly complicates the interpretation of observed changes in blood pressure and heart rate caused by the administration of a drug. Any drug-induced increase in blood pressure causes a reflex slowing of the heart rate making it difficult to separate the direct drug effect from the indirect reflex. By removing these central baroreceptor reflexes, pithing makes the study of drug effects much easier. In addition, the pithing wire in the spinal columm allows the selective electrical stimulation of sympathetic nerve pathways to the heart and vasculature.
+
+
+
+This simulation allows you to observe traces of blood pressure, left ventricular pressure, venous pressure, heart rate and contractile force on a simulated chart recorder, to apply a variety of different drugs, and to observe their effects
