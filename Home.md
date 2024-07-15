@@ -4,4 +4,4 @@ RatCVS is a simulation of a pithed rat experimental preparation for investigati
 
 ![RatCVS Application](https://github.com/user-attachments/assets/469748f8-344a-4476-82d8-dd71a7684ff7)
 
-This simulation allows you to observe traces of blood pressure, left ventricular pressure, venous pressure, heart rate and contractile force on a simulated chart recorder, to apply a variety of different drugs, and to observe their effects
+This simulation allows you to observe traces of blood pressure, left ventricular pressure, venous pressure, heart rate and contractile force on a simulated chart recorder, to apply a variety of different drugs, and to observe their effects.
